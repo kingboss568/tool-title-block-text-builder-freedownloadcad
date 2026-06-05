@@ -1,0 +1,45 @@
+Title Block Text Builder
+
+Title Block Text Builder is a practical cad studio workspace for shop drawing reviewer teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://titleblock.freedownloadcad.com/
+- https://titleblock.freedownloadcad.com/tool/
+- https://titleblock.freedownloadcad.com/workspace/
+- https://titleblock.freedownloadcad.com/reports/
+- https://titleblock.freedownloadcad.com/guides/
+- https://titleblock.freedownloadcad.com/library/
+- https://titleblock.freedownloadcad.com/templates/
+- https://titleblock.freedownloadcad.com/compare/
+- https://titleblock.freedownloadcad.com/checklists/
+- https://titleblock.freedownloadcad.com/integrations/
+- https://titleblock.freedownloadcad.com/settings/
+- https://titleblock.freedownloadcad.com/plans/
+- https://titleblock.freedownloadcad.com/faq/
+- https://titleblock.freedownloadcad.com/privacy/
+- https://titleblock.freedownloadcad.com/about/
+- https://titleblock.freedownloadcad.com/guides/preflight-a-dwg-package-1/
+- https://titleblock.freedownloadcad.com/guides/standardize-a-drawing-set-2/
+- https://titleblock.freedownloadcad.com/guides/prepare-a-client-handoff-3/
+- https://titleblock.freedownloadcad.com/guides/audit-a-template-4/
+- https://titleblock.freedownloadcad.com/guides/compare-block-options-5/
+- https://titleblock.freedownloadcad.com/guides/document-drawing-assumptions-6/
+- https://titleblock.freedownloadcad.com/guides/preflight-a-dwg-package-7/
+- https://titleblock.freedownloadcad.com/guides/standardize-a-drawing-set-8/
+- https://titleblock.freedownloadcad.com/guides/prepare-a-client-handoff-9/
+- https://titleblock.freedownloadcad.com/guides/audit-a-template-10/
+- https://titleblock.freedownloadcad.com/guides/compare-block-options-11/
+- https://titleblock.freedownloadcad.com/guides/document-drawing-assumptions-12/
+- https://titleblock.freedownloadcad.com/guides/preflight-a-dwg-package-13/
+- https://titleblock.freedownloadcad.com/guides/standardize-a-drawing-set-14/
+- https://titleblock.freedownloadcad.com/guides/prepare-a-client-handoff-15/
+- https://titleblock.freedownloadcad.com/guides/audit-a-template-16/
+- https://titleblock.freedownloadcad.com/guides/compare-block-options-17/
+- https://titleblock.freedownloadcad.com/guides/document-drawing-assumptions-18/
+- https://titleblock.freedownloadcad.com/guides/preflight-a-dwg-package-19/
+- https://titleblock.freedownloadcad.com/guides/standardize-a-drawing-set-20/
+- https://titleblock.freedownloadcad.com/guides/prepare-a-client-handoff-21/
+- https://titleblock.freedownloadcad.com/guides/audit-a-template-22/
+- https://titleblock.freedownloadcad.com/guides/compare-block-options-23/
+- https://titleblock.freedownloadcad.com/guides/document-drawing-assumptions-24/
+- https://titleblock.freedownloadcad.com/guides/preflight-a-dwg-package-25/
